@@ -1,6 +1,6 @@
 {
   "version": "26.11.1-0",
-  "notes": "Hoppscotch 2026.11.1 is a small patch release. It fixes the self-hosted web app and makes the desktop app more stable. It adds no new features.",
+  "notes": "Cancel stops a request at once, the app switches back to the default instance with the error shown once when connecting to another instance fails, and the shortcut to reopen a closed tab works. Secure cookies on localhost and cookies with long expiry dates are sent with requests, and the desktop logs redact passwords and tokens.",
   "pub_date": "2026-11-30T16:21:38.990Z",
   "platforms": {
     "linux-x86_64": {

@@ -1,23 +1,23 @@
 {
-  "version": "26.11.0-0",
-  "notes": "This release adds extensibility for workspaces and teams and keeps dependencies up to date. New platform hooks for workspace overlays, team creation and team errors let platforms customize these flows without changing shared code. Non-major dependencies for the backend and the production image have also been bumped to their latest compatible versions.",
-  "pub_date": "2026-11-23T21:47:04.389Z",
+  "version": "26.11.1-0",
+  "notes": "Hoppscotch 2026.11.1 is a small patch release. It fixes the self-hosted web app and makes the desktop app more stable. It adds no new features.",
+  "pub_date": "2026-11-30T16:54:07.228Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU92bkU4T2dhV3J0dkg4M0ltbnlXZUpvWTFTSUdXbi9TSTRvdnBVSXdLbitSUmF6cWQwb0lGcFJRY3pNR1g0VWFIbGt6ek90emswUUJ6WFZiZ2xXbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDY5MDExCWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4wX2FtZDY0LkFwcEltYWdlCjAzYjEyVGViY2MxcHhnZVdSNDA3QWJCOW1vbFFscXBiNlc1bkphb0N0UW82UzRxUUoxbG5vbUoyVXE0b2NySjIyaFpqUWwxU3FxODJMTGtneXd4SkNnPT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_linux_x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWVArYmFkRHlwTmJwWk42NWxNL0c2Z3FQQkhBekN6WURLNmYrdlVxUFJBN3pFR05tQnB1Ry9iQUtpNFpvZzlLQndwSUE3VHQ5MWJDU1VrMDhJZEhBTmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU3MzczCWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4xX2FtZDY0LkFwcEltYWdlCmtuOXZxRkVqaWZ1NFF4cEVlK0NPK3BRNWhtZWtZZHlzM01VbUZRVEFkMCtmbDY1T1I3TGg0MWFoV011TS9jQk1BeHk0RDN5aU1WS1Z1UGZSTFVRb0RBPT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_linux_x64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWURVLzVvdGYxVkovcmZva2UwSHBsSEVwL0hMMXUwbkZrRXRXSWNqT1U5cWVZZDBFZkhyRmM2dzBKTjhpd3p0dERYMVpVbWdLSVd5OEdqbjNpZnFaOEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDcwMzIxCWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4wX3g2NF9lbi1VUy5tc2kKQjF0Qi8vcUVIRndTUTNmbEtiazFKWjlySkZqb2djOTdoaC94RVk5NktVV08vcitldFU3RDNvc0hlM2FmUHNyeHYzbVlOQ21aYTU2cVRZaXJlRkxwREE9PQo=",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_win_x64.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU9Gb0Y1bFYzMG8vQkdDSjNXZ0p3UVJMMzY3TEtFM1JRYjdTbzdseHI2VDRJckNZZ3VoempHQ1FVVjBLQUo4N2V4WG90dUJyVzhVL0NuY3NaUUxCb0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU0Nzk1CWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4xX3g2NF9lbi1VUy5tc2kKYUFydmFvVzR4TTdCdERnY0dGMERXNjhCc0NVMVBRb2J5Wi9OTDlsL3Z0SWJ5VDk1ampubWlERmJvbFZGL1VwUHlNMnFTYktSTzI3KzNyc1lCSXgxQkE9PQo=",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUdFY3BDc1FlTGZYN3ZXZ1p4a28vNTZrQ2krQnRhdG5SKyt2dlV0Vzc3NmlOVWhIeXo3R2VpL1ZpUDN0RTdXTnM2ZExNRk85a0dCc0c5UlBnc1Jka3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDY4MDA0CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6CmZIMGRValYzTVFqNEVsaXc0RUZOWGJCTktWYXFwTW0xTjlmU2tYR21vTVR6UTRabTdmekdPRVdEZ3hmMUFGTjQ3NG1za2tlSEdBeHdKWDFmdyt2NER3PT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_mac_x64.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUxYdlFWcjFtQ1NPd05uRlY2dzZZd1pRQ3lMQjhUeHVnb2M5MDFPM000VUJTWVlhczNaS2Q2S1VGREh0YkdudXlUb0Jud3JMc1p0cG9hWUZhZVo5Z3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUyOTA0CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Cm5kZWpiSXBZci9xcjMrZTdtdEFsR1dPRWU2T1J2elpNU1dlKzVPV1UwaklVb0tKQWVVdGhBdFM4S2YzRXg2V3R2c0VIWXhHQ3NOY2VXUXduanE4K0JnPT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_mac_x64.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUF4M3hudUhaRzgwL1FKQnI5YzN4a1BwZERhVDNaaUNOM2JTa1pseU1ncVI3STFVM3ZkRVlCcHBpbWp4dFVtblZxMzRzcGwrM1M0dWFMQ3I2YVNiMXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDY4MDAwCWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6ClB5NVpwTXJLVDRKUk40STl6R3JhM3JCMy9iam0reVl6alkzQUYxMDVUeldCdGhMYTVhSC9lV0V0eGEzUFRDRm1USm9KRmgvZ1dDRlVsTXRJcTBnQ0JnPT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_mac_aarch64.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUNMMkl2cHNVY1FRMG95cWlIWEpOYktoQmdONk1PL0ZydjYxekFFRTNiSytSeWlFalFmTmlYa2Jramp5dE10WmlJZWkvUkV0Z3RaYThSZjBoWVByaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUyOTI4CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Ci9vYVNlM0dFV1JkdjZyZDBmditVVUI2NjhBUHNzWVdYOGlOelprNytiU01MUEt4Wi9zSUNRWVR4MGJjVlBlNjVLREFFa2EwWDBWRDdzWmNTdHd0VEJnPT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_mac_aarch64.tar.gz"
     }
   }
 }

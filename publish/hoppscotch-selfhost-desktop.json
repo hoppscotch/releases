@@ -1,23 +1,23 @@
 {
-  "version": "26.11.1-0",
-  "notes": "Cancel stops a request at once, the app switches back to the default instance with the error shown once when connecting to another instance fails, and the shortcut to reopen a closed tab works. Secure cookies on localhost and cookies with long expiry dates are sent with requests, and the desktop logs redact passwords and tokens.",
-  "pub_date": "2026-11-30T16:21:38.990Z",
+  "version": "26.12.0-0",
+  "notes": "On macOS the app trusts root certificates installed by an MDM profile, for requests and login. Variables in the URLs of imported Postman collections work, environment variables are detected every time, form fields with names like toString are sent.",
+  "pub_date": "2026-12-30T15:55:06.931Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUZKMlVjWnRIZ3VkM3BvVm92cG5oUjVqdDNKN282WnRocXBBTUtpQUtjMkF5a2h1WVFGWStqVG1vdmhpYzltSlU0U24wRFpsaGhhTXZQSS8ybU4yZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU0MTg0CWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4xX2FtZDY0LkFwcEltYWdlCnhOaERrQ04vVXN5ZElpZEdCbVNrczlOSU9MaERubmpPbVBaRWNRMWNBbFF6aFF5SEgzY3FqT1E1M090V2xQeFlOZDlCMlBYbXRucFh4Z1kxS0FxYkFBPT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_linux_x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUI2UUVMcDRuZnhMbkNhSnJ5S2Fwd2xnTWswSWsyK3h5RS9vM0ZVTDIrWXJTQTZDMG8yckJrZkF1eVRKQU5zWFRJR1BqVmc3ZXRLT2p5ZFRwVktuMncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1NDcwCWZpbGU6SG9wcHNjb3RjaF8yNi4xMi4wX2FtZDY0LkFwcEltYWdlCkt4ZmxlKzhza2cyNUkwUUNNeEdxZlZHaG9ObUFRYUhWY2l6WnQ4MVdTb3B6c3dvZG5HNmp6M1RoZlRheUVXRFpscS8vWllDcmNOTWdNbGljWHlFVEFBPT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_SelfHost_linux_x64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUd4UkUxNWEvaWNsSkd6U0lta0VwbEdVZEFvOTVaYW11NCtPd2NrZk1HTmo3V3BUQkdzMER3UGlYSHM2WDNmK3RkK2JQVlpFVlBuamVITG14NmtwNHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU1NTEwCWZpbGU6SG9wcHNjb3RjaF8yNi4xMS4xX3g2NF9lbi1VUy5tc2kKMnd1Q2hOMk9yc3FLQUlOWmE4UjNBc2JnWENzZDJqQW5oTjlvV0lzWGJKVmM5ZEZDOEJSRE9Jemc0L0RlVmFaTStxMFZEU1BEZzJiaURpRFEyOGtiQ0E9PQo=",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_win_x64.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUhrQWp2UzcxSEF5R1pLeE9OOXhYRG41OXlyemcrMTJET0hKRUhrc3Y0TitWQmpkUHJLcUxhV0tBRERVb3g3bTg4TVcrYUlRaGtpazV0Z2xLSmhsRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1OTYwCWZpbGU6SG9wcHNjb3RjaF8yNi4xMi4wX3g2NF9lbi1VUy5tc2kKVC9pWTlYL3ZiejR3c3FEQVNnMU84TEEyc1kya2xxWEZyWDExZFBmMFJxSnZ2STNUN0FDSnZCbUVKNW1QZEVKRXNobTBFSitzRXRLL0NHVEJBQ3orQWc9PQo=",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_SelfHost_win_x64.msi"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUo1K3dCbnZjcmZMTWczZW9ZUlZybWJRUkdUU21hZWdxQ3VIR1hWNFFtUVVpeU9VMDdXU1ZqTHdFaGZtMG5QN2FJRG9nMzgxb2JzMzZRN2ViZ29uRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUzNTgyCWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6CnZOdVpSOTdBVmthOWVySVIxZUZpTTYrMms4SVRLRWsyQmczQWd3cjRwdkZXQkJHWGxUeS9Rc2QvZkswM05NRlFJZXo0VU9VK05RaUg3Q2xSd09jUERRPT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_mac_x64.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUc3Y3hGWFE0MEgxcll5MHhjOGhHTk1UZ041ZEpSZEtXRmlPalVSQ0ZkSER4R1lxelo5N3RqZ1B0eHJZR2doL2E1eEhUSTRhT1o1Zy8vQm96UTRFWlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0NzI1CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Ckt1N1lBWjE5alpZTHNudysrcE1qTmY2ZW5QNWFmRkdueUU4VTZLaGkwK0tBVnF1WHR5QTJCT28vdXdCYmVSakI3MERJMjhoTkNvYThwSFRuOTV4dUFBPT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_SelfHost_mac_x64.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUg1REFtZENjOU5IU2MxR0FJZHV2bDdteGt1a2xjWXhvY2tKTHcwSnJ6MkgvUkxiUll2LzFVRktiS1RBRnh3MTNTaGV0WWtSWjVHa0tjbXdnSDJ2QWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUzNTQ3CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6CmlrS0lHR2gxdE5oT1Y1VWhlYlpyRmtaU0pDTlhkd2VUZHh4YnZ4OVdrY2lWSmg3d2VaMGNaZU5NR05BRnQzQzBmTHlwL0RFQytwdU9EWmlHQVBCUEFRPT0K",
-      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_mac_aarch64.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU1qNURFbVEvMExlemQxV0xpajduWW16emd4UEh3bnhwekpaREVlZHFQcnplbFZEWlZCbFdTUUUrS1E1a2dJTUN2dU5YbGZYQ1prUGdpeXlJcTlibWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0NzQ0CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Ck5UL3FNZk9WLzF0L0M2cTNMUUk5eFM5elJQV0MzUTEya1cxb1dZcVIrcFZ2ZzdqQmo3ZUY5MmdBMkFmdm8ya2VBSk92M004VVFnU2hxWlZXamZreUJ3PT0K",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_SelfHost_mac_aarch64.tar.gz"
     }
   }
 }
